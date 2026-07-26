@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+attendance.db
+face_model.yml
+face_labels.pkl
+.env
+.vscode/
